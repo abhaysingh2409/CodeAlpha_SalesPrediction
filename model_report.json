@@ -1,0 +1,56 @@
+{
+  "features": [
+    "TV",
+    "Radio",
+    "Newspaper"
+  ],
+  "target": "Sales",
+  "train_size": 160,
+  "test_size": 40,
+  "random_state": 42,
+  "best_model": "Gradient Boosting Regressor",
+  "best_metrics": {
+    "model": "Gradient Boosting Regressor",
+    "r2_score": 0.9831399113283361,
+    "mae": 0.6181190758437476,
+    "mse": 0.5321649894213747,
+    "rmse": 0.7294963943854519
+  },
+  "model_comparison": [
+    {
+      "model": "Linear Regression",
+      "r2_score": 0.8994380241009119,
+      "mae": 1.4607567168117601,
+      "mse": 3.1740973539761073,
+      "rmse": 1.781599661533451
+    },
+    {
+      "model": "Decision Tree Regressor",
+      "r2_score": 0.9310914968293178,
+      "mae": 0.9850000000000001,
+      "mse": 2.175,
+      "rmse": 1.4747881203752624
+    },
+    {
+      "model": "Random Forest Regressor",
+      "r2_score": 0.9801554927485485,
+      "mae": 0.6632278430134665,
+      "mse": 0.6263639650537423,
+      "rmse": 0.7914315921504159
+    },
+    {
+      "model": "Gradient Boosting Regressor",
+      "r2_score": 0.9831399113283361,
+      "mae": 0.6181190758437476,
+      "mse": 0.5321649894213747,
+      "rmse": 0.7294963943854519
+    }
+  ],
+  "sales_mean": 14.0225,
+  "sales_std": 5.217456565710478,
+  "feature_means": {
+    "TV": 147.0425,
+    "Radio": 23.264000000000006,
+    "Newspaper": 30.553999999999995
+  }
+}
